@@ -26,6 +26,20 @@ Alabaster's behavior & style can be customized in multiple ways:
           insertion or something more complicated.)
 
 
+Page source
+===========
+
+To hide the "Page source" link in the footer, set
+`html_show_sourcelink <https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-html_show_sourcelink>`_
+to ``False`` in ``conf.py``, outside ``html_theme_options``.
+This hides the link but still copies the source files to ``_sources/``.
+
+To omit those files as well, set
+`html_copy_source <https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-html_copy_source>`_
+to ``False`` instead. Build into a clean output directory so that source files
+from an earlier build are not published.
+
+
 .. _custom-stylesheet:
 
 Custom stylesheet
